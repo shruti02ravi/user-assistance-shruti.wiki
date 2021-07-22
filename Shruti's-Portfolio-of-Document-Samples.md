@@ -6,3 +6,5 @@ Here is my documentation
 --- | --- | --- | --- |
 
 ![Puppies](https://github.com/shruti02ravi/user-assistance-shruti/blob/main/Picture.PNG)
+
+[shruti.ravi0202@gmail.com](mailto:shruti.ravi0202@gmail.com)
